@@ -1,0 +1,5 @@
+schemaVersion: '1.2'
+dependencies:
+  connectionReferences:
+    - name: greetings
+      resourceRef: service:/my-integrations/greetings/v1/1dace/PROJECT

@@ -1,0 +1,14 @@
+[package]
+org = "ChiranFernando"
+name = "hello_service"
+version = "0.1.0"
+title = "Hello Service"
+
+[build-options]
+sticky = true
+
+[[tool.openapi]]
+id = "greetings"
+targetModule = "greetings"
+filePath = ".choreo/greetings-spec.yaml"
+remoteId = "greetings"
